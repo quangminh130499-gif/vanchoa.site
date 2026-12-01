@@ -3,7 +3,7 @@ export default {
     const url = new URL(request.url);
 
     const redirectUrl =
-      "https://cawsg.com/4/9115055";
+      "https://adsgateway.net/X4EML";
 
     const html = `<!DOCTYPE html>
 <html lang="en">
